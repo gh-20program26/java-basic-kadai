@@ -7,6 +7,8 @@ public class Car_Chapter15 {
 	
 	// ギアの値により速度を変えるメソッド
 	public void changeGear( int afterGear ) {
+
+		System.out.println("ギア" + this.gear + "から" + afterGear + "に切り替えました");
 		
 		this.gear = afterGear;
 		
@@ -22,6 +24,6 @@ public class Car_Chapter15 {
 	
 	// ギアチェンジ後の速度を表示するメソッド
 	public void run() {
-		System.out.println(this.speed);
+		System.out.println("速度は時速" + this.speed + "kmです");
 	}
 }
