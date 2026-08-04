@@ -2,11 +2,11 @@ package kadai_021;
 
 import java.util.HashMap;
 
-public class Dictionnary_Chapter21 {
+public class Dictionary_Chapter21 {
 	
 	HashMap<String, String> fruitsMap = new HashMap<String, String>();
 	
-	public Dictionnary_Chapter21() {
+	public Dictionary_Chapter21() {
 		fruitsMap.put("apple","りんご");
 		fruitsMap.put("peach", "桃");
 		fruitsMap.put("banana", "バナナ");
@@ -19,11 +19,14 @@ public class Dictionnary_Chapter21 {
 		fruitsMap.put("cherry", "さくらんぼ");
 	}
 	
-	public void research(String fruits) {
-		if (fruitsMap.containsKey(fruits) == true) {
-			System.out.println(fruits + "の意味は" + fruitsMap.get(fruits));
-		} else {
-			System.out.println(fruits + "は辞書に存在しません");
+	public void research(String[] fruits) {
+		
+		for (int i = 0; i < fruits.length; i++) {
+			if (fruitsMap.containsKey(fruits[i]) == true) {
+				System.out.println(fruits[i] + "の意味は" + fruitsMap.get(fruits[i]));
+			} else {
+				System.out.println(fruits[i] + "は辞書に存在しません");
+			}
 		}
 	}
 }
